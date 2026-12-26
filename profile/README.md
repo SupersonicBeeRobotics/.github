@@ -4,7 +4,7 @@
 
 ### A modular platform for autonomous mobile robots.
 
-We develop Comb and use CombRover, its physical reference robot, to integrate hardware and test the platform.
+We develop reusable SupersonicBee Robotics (SB Robotics) software and integrate it on our first robot, Comb Rover V1.
 
 [Website](https://robotics.supersonicbee.com/) · [Contact](mailto:contact@supersonicbee.com)
 
@@ -16,7 +16,7 @@ Our goal is to develop reusable robotics infrastructure that allows developers t
 
 ## Projects
 
-Comb brings sensing, navigation, and motion control together for mobile robots. On CombRover, we test how the [robot software](https://github.com/SupersonicBeeRobotics/jimmbot_robot), [hardware](https://github.com/SupersonicBeeRobotics/jimmbot_hardware), and [navigation tools](https://github.com/SupersonicBeeRobotics/jimmbot_navigation) work together.
+On Comb Rover V1, we test how the [robot software](https://github.com/SupersonicBeeRobotics/comb_robot), [hardware](https://github.com/SupersonicBeeRobotics/sbrobotics_control), and [navigation tools](https://github.com/SupersonicBeeRobotics/comb_navigation) work together.
 
 ## About
 
