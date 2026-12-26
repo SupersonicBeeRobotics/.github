@@ -16,7 +16,7 @@ Our goal is to develop reusable robotics infrastructure that allows developers t
 
 ## Projects
 
-On Comb Rover V1, we test how the [robot software](https://github.com/SupersonicBeeRobotics/comb_robot), [hardware](https://github.com/SupersonicBeeRobotics/sbrobotics_control), and [navigation tools](https://github.com/SupersonicBeeRobotics/comb_navigation) work together.
+On Comb Rover V1, we test how the [robot software](https://github.com/SupersonicBeeRobotics/comb_robot), [hardware](https://github.com/SupersonicBeeRobotics/sbrobotics_control), and [navigation tools](https://github.com/SupersonicBeeRobotics/comb_robot/tree/lyrical/comb_navigation) work together.
 
 ## About
 
